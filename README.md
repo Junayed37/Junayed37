@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Junayed Rashid 👋
 
-<!--
-**Junayed37/Junayed37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Web Developer  
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I am a passionate full stack web developer currently sharpening my web development skills and building projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+
+## 📫 Connect With Me
+- GitHub: https://github.com/Junayed37
+- LinkedIn: https://linkedin.com/in/yourusername
+- Email: yourmail@example.com
