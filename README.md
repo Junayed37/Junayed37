@@ -14,5 +14,5 @@ I am a passionate full stack web developer currently sharpening my web developme
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/Junayed37
-- LinkedIn: https://linkedin.com/in/yourusername
-- Email: yourmail@example.com
+- LinkedIn: https://linkedin.com/in/junayed-rashid-7a8373330
+- Email: junayedrashid.dev@gmail.com
