@@ -9,8 +9,10 @@ I am a passionate full stack web developer currently sharpening my web developme
 - HTML
 - CSS
 - JavaScript
-- PHP
 - MySQL
+- NodeJs
+- Express
+- PostgreSQL
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/Junayed37
